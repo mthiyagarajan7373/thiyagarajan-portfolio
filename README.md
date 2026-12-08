@@ -27,6 +27,13 @@ npm run build
 npm start
 ```
 
+## Deploy to Netlify
+
+- Framework: Next.js
+- Production branch: `main`
+- Build command: `npm run build`
+- Publish directory: `.next` (Netlify's Next.js adapter manages the deployment output.)
+
 ## Deploy to Vercel
 
 1. Push this repository to GitHub.
