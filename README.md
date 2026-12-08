@@ -1,23 +1,24 @@
 # Thiyagarajan Portfolio
 
-Premium developer portfolio for **Thiyagarajan — Full Stack Developer and React Native Engineer**.
+A premium dark portfolio for **Thiyagarajan — Full Stack Developer and React Native Engineer**.
 
 ## Technology
 
-- Next.js 14
-- React 18
-- TypeScript
+- Next.js 14 App Router
+- React 18 and TypeScript
 - Tailwind CSS
-- Lucide icons
+- Lucide React
 
 ## Local development
+
+Use Node.js 18.17 or newer. No environment variables are required.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open [http://localhost:3000](http://localhost:3000).
 
 ## Production build
 
@@ -25,6 +26,14 @@ Open `http://localhost:3000`.
 npm run build
 npm start
 ```
+
+## Deploy to Vercel
+
+1. Push this repository to GitHub.
+2. In [Vercel](https://vercel.com), choose **Add New → Project** and import `mthiyagarajan7373/thiyagarajan-portfolio`.
+3. Keep the detected Next.js framework settings and defaults. No environment variables are needed.
+4. Select **Deploy**. Vercel will build the project and provide a deployment URL when it succeeds.
+5. For future updates, push commits to the connected branch; Vercel will create deployments automatically.
 
 ## Profiles
 
